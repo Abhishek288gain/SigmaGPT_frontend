@@ -83,6 +83,7 @@ export default function SideBar(){
 
     return (
         <section  className="sideBar">
+            <h1>Hi Abhi</h1>
             {/* new Chat btn */}
             <button onClick={createNewChat}>
                 <img src="/blacklogo.png" alt="SigmaGPT Logo" className="logo" />
