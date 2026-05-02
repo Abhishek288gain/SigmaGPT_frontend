@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #0b0f1a;
+}
+
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+}
+
+.login-box {
+    width: 380px;
+    padding: 30px;
+    border-radius: 16px;
+    background: #0b0f1a;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+    text-align: center;
+}
+
+.heading {
+    font-weight: bold;
+    color: white;
+    background-color: black;
+    font-size: 30px;
+    font-style: oblique;
+}
+
+
+h3 {
+    color: #a855f7;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #2d2d2d;
+    background: transparent;
+    color: white;
+    outline: none;
+}
+
+.input-group input:focus {
+    border: 1px solid #a855f7;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #a855f7, #3b82f6);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    opacity: 0.9;
+}
+
+.signup-text {
+    margin-top: 15px;
+    color: #aaa;
+}
+
+.signup-text span {
+    color: #a855f7;
+    cursor: pointer;
+}
+
+.divider {
+    margin: 20px 0;
+    color: #666;
+}
+
+.google-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}

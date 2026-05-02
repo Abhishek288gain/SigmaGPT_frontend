@@ -1,0 +1,40 @@
+.chats{
+    max-width: 700px; /* becaues our input box also cover 700px width */
+      /*becues we wnat scroling in chat section in y-axis*/
+    overflow-y: auto;        /* better than scroll */
+      /* Firefox */
+    scrollbar-width: thin;
+    scrollbar-color: #4caf50 #121212;
+    padding: 8rem; 
+}
+
+.userDiv{
+    display: flex;
+    justify-content: flex-end;
+}
+.gptDiv{
+    text-align: left;
+    font-size: 0.9rem;
+}
+.userMsg{
+    background-color: #323232;
+    padding: 10px 20px;
+    border-radius: 14px;
+    margin-left: 15rem;
+    max-width: 500px; /* so that user msg will not equal to input box*/
+    width: fit-content;
+}
+
+
+
+/* for that we use react library */
+/* .gptMsg{
+
+} */
+
+.hljs{
+    border-radius: 14px !important;
+}
+pre{
+    white-space: pre-wrap;
+}

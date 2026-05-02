@@ -1,0 +1,96 @@
+/* FULL SCREEN OVERLAY */
+.profileModal {
+  position: fixed;
+  inset: 0; /* top:0 left:0 right:0 bottom:0 */
+  background: rgba(0, 0, 0, 0.7);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999; /* 🔥 IMPORTANT */
+}
+
+/* MODAL BOX */
+.profileBox {
+    height: 420px;
+  width: 400px;
+  background: #2b2b2b;
+  border-radius: 16px;
+  padding: 40px;
+  color: white;
+}
+.profileBox h2{
+    color: greenyellow;
+    text-align: left;   
+}
+.avatarWrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  background: #22c55e;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.cameraIcon {
+  position: absolute;
+  bottom: 5px;
+  right: 130px;
+  background: #444;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.profileBox input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 15px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background: #1e1e1e;
+  color: white;
+}
+
+.infoText {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.cancelBtn {
+  background: transparent;
+  border: 1px solid #666;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+}
+
+.saveBtn {
+  background: #aaa;
+  color: black;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+}
+.saveBtn:hover{
+  background-color: white;
+}
